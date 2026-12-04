@@ -1,0 +1,37 @@
+[
+ {
+  "file": "docs/clawx-site/changelog.html",
+  "sha256": "36f1a0651c2877c77cd6662ae3793138cda90900789a9235f3b78f850a0882d4",
+  "bytes": 63268
+ },
+ {
+  "file": "docs/clawx-site/changelog-2026-10-05.html",
+  "sha256": "aad404784633bfb3981a063f027af47bf9a123c0a7ae06c0c4ff694b39c8a4c9",
+  "bytes": 149501
+ },
+ {
+  "file": "docs/clawx-site/changelog-e18-e28.html",
+  "sha256": "ed3651992c05990ceb1b3fb6f2290756077711c837b9a40b24b75b8d56f2c844",
+  "bytes": 161418
+ },
+ {
+  "file": "docs/clawx-site/research-changelog.html",
+  "sha256": "34cd7700aeb4696693727c2fa6c7ea17874a5b159eb6b287691f3b12842ede4a",
+  "bytes": 6488
+ },
+ {
+  "file": "docs/clawx-site/evidence-inventory-changelog.html",
+  "sha256": "c7ae34485649aea49821ac1a9f5598f1acb16bd33d643e2dac78a079e260af8a",
+  "bytes": 423289
+ },
+ {
+  "file": "docs/clawx-site/changelog.js",
+  "sha256": "77d095568dd7ba531c584a9f2d78d2e524f4257c2b7e31b8ab3e98e4c69a2d3d",
+  "bytes": 1023
+ },
+ {
+  "file": "docs/clawx-site/changelog.inline.css",
+  "sha256": "1cea612366750e0459d4ef38e05a91ae4ec6ace8544452796b2070961f1b3cc9",
+  "bytes": 8018
+ }
+]
