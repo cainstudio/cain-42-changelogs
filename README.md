@@ -4,7 +4,7 @@
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
 
-**On Christmas Eve 2026, Grokbot certified the reproducibility and evidence integrity of CAIN-42, for the fifth audit in a row.** The library and overall certificates are not granted yet. [Result and limits](AUDIT_2026-12-24.md)
+**On Christmas Eve 2026, Grokbot certified the reproducibility and evidence integrity of CAIN-42, for the sixth audit in a row.** The library and overall certificates are not granted yet. [Result and limits](AUDIT_2026-12-24.md)
 
 Every public changelog page, as served. A timeline that can be diffed against the evidence bundles.
 
