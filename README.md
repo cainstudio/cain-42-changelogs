@@ -41,7 +41,7 @@ Report · All evidence, with the run ledger · Check it yourself · Pull request
 
 Every public changelog page, as served. A timeline that can be diffed against the evidence bundles.
 
-Copied unedited from the repository; [INDEX.json](INDEX.json) carries a SHA-256 per file.
+Copied from the repository; [INDEX.json](INDEX.json) carries a SHA-256 per file. On 30 December 2026 the old headline "superorganism" was replaced in four of these pages and an archive note was added, so their four checksums were renewed. The entries themselves were not changed; the earlier versions are in the git history.
 
 ## Contents
 
